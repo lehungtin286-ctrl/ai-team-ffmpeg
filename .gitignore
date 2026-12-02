@@ -1,6 +1,8 @@
 __pycache__/
 .venv/
-.env sample_files/
+.env
+sample_files/
+output/
 *_thumb.jpg
 *_audio.mp3
 *.mp4
